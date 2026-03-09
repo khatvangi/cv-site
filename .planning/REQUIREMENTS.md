@@ -1,7 +1,7 @@
 # Requirements: Kiran Boggavarapu Faculty Website
 
 **Defined:** 2026-03-08
-**Core Value:** Visitors can quickly find Kiran's research profile, publications, and contact information — a professional academic presence reflecting 77 publications and 14,000+ citations.
+**Core Value:** Visitors can quickly find Kiran's research profile, publications, and contact information -- a professional academic presence reflecting 77 publications and 14,000+ citations.
 
 ## v1 Requirements
 
@@ -77,26 +77,26 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| BIO-01 | Phase ? | Pending |
-| BIO-02 | Phase ? | Pending |
-| BIO-03 | Phase ? | Pending |
-| BIO-04 | Phase ? | Pending |
-| RES-01 | Phase ? | Pending |
-| RES-02 | Phase ? | Pending |
-| PUB-01 | Phase ? | Pending |
-| PUB-02 | Phase ? | Pending |
-| EXP-01 | Phase ? | Pending |
-| EXP-02 | Phase ? | Pending |
-| DES-01 | Phase ? | Pending |
-| DES-02 | Phase ? | Pending |
-| DES-03 | Phase ? | Pending |
-| DES-04 | Phase ? | Pending |
+| BIO-01 | Phase 2 | Pending |
+| BIO-02 | Phase 2 | Pending |
+| BIO-03 | Phase 2 | Pending |
+| BIO-04 | Phase 2 | Pending |
+| RES-01 | Phase 2 | Pending |
+| RES-02 | Phase 2 | Pending |
+| PUB-01 | Phase 2 | Pending |
+| PUB-02 | Phase 1 | Pending |
+| EXP-01 | Phase 2 | Pending |
+| EXP-02 | Phase 2 | Pending |
+| DES-01 | Phase 1 | Pending |
+| DES-02 | Phase 3 | Pending |
+| DES-03 | Phase 3 | Pending |
+| DES-04 | Phase 1 | Pending |
 
 **Coverage:**
 - v1 requirements: 14 total
-- Mapped to phases: 0
-- Unmapped: 14 ⚠️
+- Mapped to phases: 14
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-03-08*
-*Last updated: 2026-03-08 after initial definition*
+*Last updated: 2026-03-08 after roadmap creation*
