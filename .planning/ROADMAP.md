@@ -71,6 +71,6 @@ Phases execute in numeric order: 1 --> 2 --> 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Data Model | 0/2 | Not started | - |
+| 1. Foundation & Data Model | 1/2 | In progress | - |
 | 2. Content Sections | 0/? | Not started | - |
 | 3. Visual Design & Launch | 0/? | Not started | - |

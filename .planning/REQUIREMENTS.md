@@ -29,10 +29,10 @@
 
 ### Design & Infrastructure
 
-- [ ] **DES-01**: Site is responsive across mobile and desktop
+- [x] **DES-01**: Site is responsive across mobile and desktop
 - [ ] **DES-02**: Science-themed visual design with molecular/cluster aesthetic
 - [ ] **DES-03**: SEO with meta tags, Open Graph, and schema.org structured data
-- [ ] **DES-04**: Site hosted at kiran.thebeakers.com via Cloudflare tunnel on nitrogen
+- [x] **DES-04**: Site hosted at kiran.thebeakers.com via Cloudflare tunnel on nitrogen
 
 ## v2 Requirements
 
@@ -87,10 +87,10 @@
 | PUB-02 | Phase 1 | Pending |
 | EXP-01 | Phase 2 | Pending |
 | EXP-02 | Phase 2 | Pending |
-| DES-01 | Phase 1 | Pending |
+| DES-01 | Phase 1 | Complete |
 | DES-02 | Phase 3 | Pending |
 | DES-03 | Phase 3 | Pending |
-| DES-04 | Phase 1 | Pending |
+| DES-04 | Phase 1 | Complete |
 
 **Coverage:**
 - v1 requirements: 14 total
