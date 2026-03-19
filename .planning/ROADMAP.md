@@ -12,7 +12,7 @@ Three phases take this project from empty directory to live academic website. Ph
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation & Data Model** - Project scaffolding, hosting setup, publications JSON, responsive HTML skeleton
+- [x] **Phase 1: Foundation & Data Model** - Project scaffolding, hosting setup, publications JSON, responsive HTML skeleton (completed 2026-03-11)
 - [ ] **Phase 2: Content Sections** - All CV content rendered as web-adapted sections with publications from JSON
 - [ ] **Phase 3: Visual Design & Launch** - Science-themed aesthetic, SEO metadata, and production deployment
 
@@ -28,11 +28,11 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. All section anchors exist and navigation scrolls to them (about, research, publications, experience, awards, contact)
   4. publications.json contains all 77 papers as structured data (title, authors, journal, year, volume, pages)
   5. Tailwind CSS builds via CLI and produces minified output
-**Plans:** 2 plans
+**Plans:** 2/2 plans complete
 
 Plans:
-- [ ] 01-01-PLAN.md -- Project scaffolding, responsive HTML skeleton, Tailwind CSS pipeline, and hosting setup (Apache + Cloudflare)
-- [ ] 01-02-PLAN.md -- Extract all 77 publications into structured JSON and create client-side rendering script
+- [x] 01-01-PLAN.md -- Project scaffolding, responsive HTML skeleton, Tailwind CSS pipeline, and hosting setup (Apache + Cloudflare)
+- [x] 01-02-PLAN.md -- Extract all 77 publications into structured JSON and create client-side rendering script
 
 ### Phase 2: Content Sections
 **Goal**: Visitors can browse all of Kiran's academic profile -- bio, education, research interests, career timeline, awards, publications, Scholar metrics, and contact info -- written for the web
@@ -44,11 +44,11 @@ Plans:
   3. Visitor can see Google Scholar citation metrics (h-index, total citations) with link to Scholar profile
   4. Visitor can browse all 77 publications rendered from JSON with proper academic formatting and year grouping
   5. Visitor can view career timeline, research interests, and awards/grants
-**Plans**: TBD
+**Plans:** 2 plans
 
 Plans:
-- [ ] 02-01: TBD
-- [ ] 02-02: TBD
+- [ ] 02-01-PLAN.md -- Hero bio, research interests/highlights, publications intro, contact info with Scholar metrics
+- [ ] 02-02-PLAN.md -- Experience career timeline, education credentials, awards & grants
 
 ### Phase 3: Visual Design & Launch
 **Goal**: The site has a distinctive science-themed aesthetic reflecting computational chemistry research, is discoverable by search engines, and is production-ready
@@ -71,6 +71,6 @@ Phases execute in numeric order: 1 --> 2 --> 3
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Data Model | 1/2 | In progress | - |
-| 2. Content Sections | 0/? | Not started | - |
+| 1. Foundation & Data Model | 2/2 | Complete   | 2026-03-11 |
+| 2. Content Sections | 0/2 | Not started | - |
 | 3. Visual Design & Launch | 0/? | Not started | - |
