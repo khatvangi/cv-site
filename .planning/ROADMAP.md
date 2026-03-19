@@ -13,7 +13,7 @@ Three phases take this project from empty directory to live academic website. Ph
 Decimal phases appear between their surrounding integers in numeric order.
 
 - [x] **Phase 1: Foundation & Data Model** - Project scaffolding, hosting setup, publications JSON, responsive HTML skeleton (completed 2026-03-11)
-- [ ] **Phase 2: Content Sections** - All CV content rendered as web-adapted sections with publications from JSON
+- [x] **Phase 2: Content Sections** - All CV content rendered as web-adapted sections with publications from JSON
 - [ ] **Phase 3: Visual Design & Launch** - Science-themed aesthetic, SEO metadata, and production deployment
 
 ## Phase Details
@@ -44,11 +44,11 @@ Plans:
   3. Visitor can see Google Scholar citation metrics (h-index, total citations) with link to Scholar profile
   4. Visitor can browse all 77 publications rendered from JSON with proper academic formatting and year grouping
   5. Visitor can view career timeline, research interests, and awards/grants
-**Plans:** 2 plans
+**Plans:** 2/2 plans complete
 
 Plans:
-- [ ] 02-01-PLAN.md -- Hero bio, research interests/highlights, publications intro, contact info with Scholar metrics
-- [ ] 02-02-PLAN.md -- Experience career timeline, education credentials, awards & grants
+- [x] 02-01-PLAN.md -- Hero bio, research interests/highlights, publications intro, contact info with Scholar metrics
+- [x] 02-02-PLAN.md -- Experience career timeline, education credentials, awards & grants
 
 ### Phase 3: Visual Design & Launch
 **Goal**: The site has a distinctive science-themed aesthetic reflecting computational chemistry research, is discoverable by search engines, and is production-ready
@@ -59,10 +59,10 @@ Plans:
   2. Page includes schema.org JSON-LD (Person), Open Graph meta tags, and proper title/description
   3. Typography uses distinctive font pairing (per project design guidelines), not generic system fonts
   4. All images optimized (WebP where possible), page loads fast on mobile
-**Plans**: TBD
+**Plans:** 1 plan
 
 Plans:
-- [ ] 03-01: TBD
+- [ ] 03-01-PLAN.md -- Science-themed visual design (molecular SVGs, enhanced CSS backgrounds, section dividers) and SEO metadata (JSON-LD, OG tags, OG image)
 
 ## Progress
 
@@ -72,5 +72,5 @@ Phases execute in numeric order: 1 --> 2 --> 3
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation & Data Model | 2/2 | Complete   | 2026-03-11 |
-| 2. Content Sections | 0/2 | Not started | - |
-| 3. Visual Design & Launch | 0/? | Not started | - |
+| 2. Content Sections | 2/2 | Complete | 2026-03-19 |
+| 3. Visual Design & Launch | 0/1 | Not started | - |
