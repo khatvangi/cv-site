@@ -8,7 +8,7 @@
 ### Bio & Profile
 
 - [x] **BIO-01**: Visitor can read a professional bio adapted for web (not raw CV text)
-- [ ] **BIO-02**: Visitor can view education & credentials (PhD, MSc, BSc, leadership training)
+- [x] **BIO-02**: Visitor can view education & credentials (PhD, MSc, BSc, leadership training)
 - [x] **BIO-03**: Visitor can find contact information (email, location)
 - [x] **BIO-04**: Visitor can see Google Scholar citation metrics (h-index 39, 14K citations)
 
@@ -24,8 +24,8 @@
 
 ### Experience
 
-- [ ] **EXP-01**: Visitor can view career timeline (McNeese 2008-present, VCU 2005-2008, PNNL 2002-2005)
-- [ ] **EXP-02**: Visitor can see awards & grants (Cottrell Award, BoR-RCS, endowed professorships)
+- [x] **EXP-01**: Visitor can view career timeline (McNeese 2008-present, VCU 2005-2008, PNNL 2002-2005)
+- [x] **EXP-02**: Visitor can see awards & grants (Cottrell Award, BoR-RCS, endowed professorships)
 
 ### Design & Infrastructure
 
@@ -78,15 +78,15 @@
 | Requirement | Phase | Status |
 |-------------|-------|--------|
 | BIO-01 | Phase 2 | Complete |
-| BIO-02 | Phase 2 | Pending |
+| BIO-02 | Phase 2 | Complete |
 | BIO-03 | Phase 2 | Complete |
 | BIO-04 | Phase 2 | Complete |
 | RES-01 | Phase 2 | Complete |
 | RES-02 | Phase 2 | Complete |
 | PUB-01 | Phase 2 | Complete |
 | PUB-02 | Phase 1 | Complete |
-| EXP-01 | Phase 2 | Pending |
-| EXP-02 | Phase 2 | Pending |
+| EXP-01 | Phase 2 | Complete |
+| EXP-02 | Phase 2 | Complete |
 | DES-01 | Phase 1 | Complete |
 | DES-02 | Phase 3 | Pending |
 | DES-03 | Phase 3 | Pending |
