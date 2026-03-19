@@ -50,11 +50,12 @@ section[id] {
   content: "";
   position: absolute;
   inset: 0;
-  opacity: 0.03;
+  opacity: 0.06;
   background-image:
-    /* orbital-like radial gradients */
+    /* orbital-like radial gradients -- enhanced with 4th gradient for more coverage */
     radial-gradient(ellipse 120px 60px at 15% 20%, oklch(0.55 0.12 200) 0%, transparent 70%),
     radial-gradient(ellipse 80px 160px at 85% 40%, oklch(0.55 0.12 200) 0%, transparent 70%),
+    radial-gradient(ellipse 60px 60px at 70% 15%, oklch(0.65 0.15 170) 0%, transparent 70%),
     radial-gradient(ellipse 100px 100px at 50% 80%, oklch(0.65 0.15 170) 0%, transparent 70%);
   pointer-events: none;
   z-index: 0;
@@ -69,7 +70,7 @@ section[id] {
   content: "";
   position: absolute;
   inset: 0;
-  opacity: 0.025;
+  opacity: 0.04;
   background-image:
     repeating-linear-gradient(
       60deg,
@@ -115,4 +116,32 @@ section[id] {
   );
   pointer-events: none;
   z-index: 0;
+}
+
+/* dot-and-line molecular pattern for section backgrounds */
+.molecular-dots {
+  position: relative;
+}
+
+.molecular-dots::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0.04;
+  background-image:
+    radial-gradient(circle 3px at 25% 25%, oklch(0.55 0.12 200) 2px, transparent 3px),
+    radial-gradient(circle 3px at 75% 25%, oklch(0.55 0.12 200) 2px, transparent 3px),
+    radial-gradient(circle 3px at 50% 75%, oklch(0.55 0.12 200) 2px, transparent 3px);
+  background-size: 80px 80px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* subtle hover enhancement for research interest + award cards */
+.card-hover {
+  transition: border-color 0.2s ease;
+}
+
+.card-hover:hover {
+  border-color: oklch(0.78 0.08 200);
 }

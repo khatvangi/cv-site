@@ -140,6 +140,19 @@
         <p class="mt-4 text-primary-600 font-light max-w-xl leading-relaxed">Computational chemist specializing in nanocatalysis, cluster science, and hydrogen storage materials. Author of 77 peer-reviewed publications with over 14,000 citations, with research featured in <em>Science</em>, <em>Nature Materials</em>, and <em>PNAS</em>.</p>
       </div>
     </div>
+
+    <!-- decorative molecular cluster SVG -->
+    <svg class="absolute top-8 right-8 w-36 h-36 opacity-5 text-primary-200 hidden md:block" viewBox="0 0 100 100" aria-hidden="true">
+      <circle cx="50" cy="25" r="7" fill="currentColor"/>
+      <circle cx="25" cy="55" r="5" fill="currentColor"/>
+      <circle cx="75" cy="55" r="5" fill="currentColor"/>
+      <circle cx="50" cy="80" r="4" fill="currentColor"/>
+      <line x1="50" y1="25" x2="25" y2="55" stroke="currentColor" stroke-width="1.5"/>
+      <line x1="50" y1="25" x2="75" y2="55" stroke="currentColor" stroke-width="1.5"/>
+      <line x1="25" y1="55" x2="75" y2="55" stroke="currentColor" stroke-width="1.5"/>
+      <line x1="25" y1="55" x2="50" y2="80" stroke="currentColor" stroke-width="1.5"/>
+      <line x1="75" y1="55" x2="50" y2="80" stroke="currentColor" stroke-width="1.5"/>
+    </svg>
   </header>
 
   <main>
@@ -152,19 +165,19 @@
 
         <!-- research interest cards -->
         <div class="grid md:grid-cols-2 gap-4">
-          <div class="bg-cream rounded-lg p-5 border border-primary-100">
+          <div class="bg-cream rounded-lg p-5 border border-primary-100 card-hover">
             <h3 class="font-heading text-lg font-bold text-primary-700 mb-2">Nanocatalysis</h3>
             <p class="text-primary-600 font-light text-sm">Gold and gold-metal alloy nanoparticles for catalytic applications, exploring size-dependent reactivity and selectivity at the nanoscale.</p>
           </div>
-          <div class="bg-cream rounded-lg p-5 border border-primary-100">
+          <div class="bg-cream rounded-lg p-5 border border-primary-100 card-hover">
             <h3 class="font-heading text-lg font-bold text-primary-700 mb-2">Hydrogen Storage</h3>
             <p class="text-primary-600 font-light text-sm">Computational studies of hydrogen storage materials, including metal hydrides and cluster-based approaches for clean energy applications.</p>
           </div>
-          <div class="bg-cream rounded-lg p-5 border border-primary-100">
+          <div class="bg-cream rounded-lg p-5 border border-primary-100 card-hover">
             <h3 class="font-heading text-lg font-bold text-primary-700 mb-2">Green Chemistry</h3>
             <p class="text-primary-600 font-light text-sm">Sustainable chemistry approaches and applications, designing catalytic processes with reduced environmental impact.</p>
           </div>
-          <div class="bg-cream rounded-lg p-5 border border-primary-100">
+          <div class="bg-cream rounded-lg p-5 border border-primary-100 card-hover">
             <h3 class="font-heading text-lg font-bold text-primary-700 mb-2">Clusters &amp; Cluster-Assembled Materials</h3>
             <p class="text-primary-600 font-light text-sm">Structure and reactivity of atomic and molecular clusters, including superatoms and cluster-assembled materials with tailored properties.</p>
           </div>
@@ -199,8 +212,19 @@
       </div>
     </section>
 
+    <!-- molecular bond divider -->
+    <div class="max-w-5xl mx-auto px-4">
+      <svg class="w-full h-6 text-primary-200" viewBox="0 0 800 24" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="0" y1="12" x2="350" y2="12" stroke="currentColor" stroke-width="1"/>
+        <circle cx="360" cy="12" r="4" fill="currentColor"/>
+        <line x1="370" y1="12" x2="430" y2="12" stroke="currentColor" stroke-width="1"/>
+        <circle cx="440" cy="12" r="4" fill="currentColor"/>
+        <line x1="450" y1="12" x2="800" y2="12" stroke="currentColor" stroke-width="1"/>
+      </svg>
+    </div>
+
     <!-- publications section -->
-    <section id="publications" class="relative py-16 md:py-20 bg-cream">
+    <section id="publications" class="molecular-dots relative py-16 md:py-20 bg-cream">
       <div class="relative z-10 max-w-5xl mx-auto px-4">
         <h2 class="font-heading text-3xl md:text-4xl font-bold text-primary-800 mb-6">Publications</h2>
         <p class="text-primary-600 font-light mb-8">77 peer-reviewed publications spanning computational chemistry, nanocatalysis, and cluster science, with over 14,000 citations collectively.</p>
@@ -255,6 +279,17 @@
       </div>
     </section>
 
+    <!-- molecular bond divider -->
+    <div class="max-w-5xl mx-auto px-4">
+      <svg class="w-full h-6 text-primary-200" viewBox="0 0 800 24" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="0" y1="12" x2="350" y2="12" stroke="currentColor" stroke-width="1"/>
+        <circle cx="360" cy="12" r="4" fill="currentColor"/>
+        <line x1="370" y1="12" x2="430" y2="12" stroke="currentColor" stroke-width="1"/>
+        <circle cx="440" cy="12" r="4" fill="currentColor"/>
+        <line x1="450" y1="12" x2="800" y2="12" stroke="currentColor" stroke-width="1"/>
+      </svg>
+    </div>
+
     <!-- awards section -->
     <section id="awards" class="hex-grid-bg relative py-16 md:py-20 bg-cream">
       <div class="relative z-10 max-w-5xl mx-auto px-4">
@@ -263,23 +298,23 @@
         <!-- awards -->
         <h3 class="font-heading text-xl font-bold text-primary-700 mb-4">Awards</h3>
         <div class="space-y-4">
-          <div class="bg-white rounded-lg p-4 border border-primary-100">
+          <div class="bg-white rounded-lg p-4 border border-primary-100 card-hover">
             <p class="font-medium text-primary-700">Cottrell College Science Award, Research Corporation</p>
             <p class="text-sm text-primary-500 font-light">$44,000 &middot; 2008 - 2010</p>
           </div>
-          <div class="bg-white rounded-lg p-4 border border-primary-100">
+          <div class="bg-white rounded-lg p-4 border border-primary-100 card-hover">
             <p class="font-medium text-primary-700">BoR-RCS Award on PbS-Babycrystals</p>
             <p class="text-sm text-primary-500 font-light">$90,000 &middot; 2012 - 2015</p>
           </div>
-          <div class="bg-white rounded-lg p-4 border border-primary-100">
+          <div class="bg-white rounded-lg p-4 border border-primary-100 card-hover">
             <p class="font-medium text-primary-700">Outstanding Performance Award, Pacific Northwest National Laboratory</p>
             <p class="text-sm text-primary-500 font-light">2004</p>
           </div>
-          <div class="bg-white rounded-lg p-4 border border-primary-100">
+          <div class="bg-white rounded-lg p-4 border border-primary-100 card-hover">
             <p class="font-medium text-primary-700">FWO Post-Doctoral Fellowship, Belgium</p>
             <p class="text-sm text-primary-500 font-light">2000 - 2001</p>
           </div>
-          <div class="bg-white rounded-lg p-4 border border-primary-100">
+          <div class="bg-white rounded-lg p-4 border border-primary-100 card-hover">
             <p class="font-medium text-primary-700">Senior and Junior Research Fellowship, CSIR, India</p>
           </div>
         </div>
@@ -288,15 +323,15 @@
         <div class="mt-8">
           <h3 class="font-heading text-xl font-bold text-primary-700 mb-4">Grants</h3>
           <div class="space-y-4">
-            <div class="bg-white rounded-lg p-4 border border-primary-100">
+            <div class="bg-white rounded-lg p-4 border border-primary-100 card-hover">
               <p class="font-medium text-primary-700">TASC Multi-Year Grant for Instrumentation</p>
               <p class="text-sm text-primary-500 font-light">$700,000</p>
             </div>
-            <div class="bg-white rounded-lg p-4 border border-primary-100">
+            <div class="bg-white rounded-lg p-4 border border-primary-100 card-hover">
               <p class="font-medium text-primary-700">External Grants for Research and Education</p>
               <p class="text-sm text-primary-500 font-light">~$150,000</p>
             </div>
-            <div class="bg-white rounded-lg p-4 border border-primary-100">
+            <div class="bg-white rounded-lg p-4 border border-primary-100 card-hover">
               <p class="font-medium text-primary-700">Instrumentation Upgrades as Department Chair</p>
               <p class="text-sm text-primary-500 font-light">~$800,000</p>
             </div>
@@ -307,15 +342,15 @@
         <div class="mt-8">
           <h3 class="font-heading text-xl font-bold text-primary-700 mb-4">Honors</h3>
           <div class="space-y-4">
-            <div class="bg-white rounded-lg p-4 border border-primary-100">
+            <div class="bg-white rounded-lg p-4 border border-primary-100 card-hover">
               <p class="font-medium text-primary-700">Endowed Professorships in Science</p>
               <p class="text-sm text-primary-500 font-light">2008, 2009, 2011, 2012, 2013</p>
             </div>
-            <div class="bg-white rounded-lg p-4 border border-primary-100">
+            <div class="bg-white rounded-lg p-4 border border-primary-100 card-hover">
               <p class="font-medium text-primary-700">Shearman Research Fund</p>
               <p class="text-sm text-primary-500 font-light">2008</p>
             </div>
-            <div class="bg-white rounded-lg p-4 border border-primary-100">
+            <div class="bg-white rounded-lg p-4 border border-primary-100 card-hover">
               <p class="font-medium text-primary-700">Travel Grants for Emerging Faculty, Board of Regents, Louisiana</p>
               <p class="text-sm text-primary-500 font-light">2010 - 2012</p>
             </div>
@@ -368,6 +403,17 @@
 
       </div>
     </section>
+
+    <!-- molecular bond divider -->
+    <div class="max-w-5xl mx-auto px-4">
+      <svg class="w-full h-6 text-primary-200" viewBox="0 0 800 24" preserveAspectRatio="none" aria-hidden="true">
+        <line x1="0" y1="12" x2="350" y2="12" stroke="currentColor" stroke-width="1"/>
+        <circle cx="360" cy="12" r="4" fill="currentColor"/>
+        <line x1="370" y1="12" x2="430" y2="12" stroke="currentColor" stroke-width="1"/>
+        <circle cx="440" cy="12" r="4" fill="currentColor"/>
+        <line x1="450" y1="12" x2="800" y2="12" stroke="currentColor" stroke-width="1"/>
+      </svg>
+    </div>
 
     <!-- contact section -->
     <section id="contact" class="molecular-bg relative py-16 md:py-20 bg-cream">
