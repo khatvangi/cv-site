@@ -7,20 +7,20 @@
 
 ### Bio & Profile
 
-- [ ] **BIO-01**: Visitor can read a professional bio adapted for web (not raw CV text)
+- [x] **BIO-01**: Visitor can read a professional bio adapted for web (not raw CV text)
 - [ ] **BIO-02**: Visitor can view education & credentials (PhD, MSc, BSc, leadership training)
-- [ ] **BIO-03**: Visitor can find contact information (email, location)
-- [ ] **BIO-04**: Visitor can see Google Scholar citation metrics (h-index 39, 14K citations)
+- [x] **BIO-03**: Visitor can find contact information (email, location)
+- [x] **BIO-04**: Visitor can see Google Scholar citation metrics (h-index 39, 14K citations)
 
 ### Research
 
-- [ ] **RES-01**: Visitor can browse research interests (nanocatalysis, hydrogen storage, green chemistry, clusters)
-- [ ] **RES-02**: Visitor can read research highlights and notable contributions
+- [x] **RES-01**: Visitor can browse research interests (nanocatalysis, hydrogen storage, green chemistry, clusters)
+- [x] **RES-02**: Visitor can read research highlights and notable contributions
 
 ### Publications
 
-- [ ] **PUB-01**: Visitor can browse all 77 publications with proper academic formatting
-- [ ] **PUB-02**: Publications stored as structured data (JSON), not hardcoded HTML
+- [x] **PUB-01**: Visitor can browse all 77 publications with proper academic formatting
+- [x] **PUB-02**: Publications stored as structured data (JSON), not hardcoded HTML
 
 ### Experience
 
@@ -77,14 +77,14 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| BIO-01 | Phase 2 | Pending |
+| BIO-01 | Phase 2 | Complete |
 | BIO-02 | Phase 2 | Pending |
-| BIO-03 | Phase 2 | Pending |
-| BIO-04 | Phase 2 | Pending |
-| RES-01 | Phase 2 | Pending |
-| RES-02 | Phase 2 | Pending |
-| PUB-01 | Phase 2 | Pending |
-| PUB-02 | Phase 1 | Pending |
+| BIO-03 | Phase 2 | Complete |
+| BIO-04 | Phase 2 | Complete |
+| RES-01 | Phase 2 | Complete |
+| RES-02 | Phase 2 | Complete |
+| PUB-01 | Phase 2 | Complete |
+| PUB-02 | Phase 1 | Complete |
 | EXP-01 | Phase 2 | Pending |
 | EXP-02 | Phase 2 | Pending |
 | DES-01 | Phase 1 | Complete |
