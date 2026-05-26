@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://kiran.thebeakers.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://kiran.thebeakers.com/about.html</loc><priority>0.9</priority></url>
+  <url><loc>https://kiran.thebeakers.com/publications.html</loc><priority>0.9</priority></url>
+  <url><loc>https://kiran.thebeakers.com/Kiran-Boggavarapu-CV.pdf</loc><priority>0.8</priority></url>
+
+  <url><loc>https://kiran.thebeakers.com/areas/natural-systems.html</loc><priority>0.7</priority></url>
+  <url><loc>https://kiran.thebeakers.com/areas/conceptual-social.html</loc><priority>0.7</priority></url>
+  <url><loc>https://kiran.thebeakers.com/areas/methods.html</loc><priority>0.7</priority></url>
+
+  <url><loc>https://kiran.thebeakers.com/areas/structural-chemistry.html</loc><priority>0.6</priority></url>
+  <url><loc>https://kiran.thebeakers.com/areas/clusters.html</loc><priority>0.6</priority></url>
+  <url><loc>https://kiran.thebeakers.com/areas/proteins.html</loc><priority>0.6</priority></url>
+  <url><loc>https://kiran.thebeakers.com/areas/epistemics.html</loc><priority>0.6</priority></url>
+  <url><loc>https://kiran.thebeakers.com/areas/vedanta.html</loc><priority>0.6</priority></url>
+  <url><loc>https://kiran.thebeakers.com/areas/cultural-criticism.html</loc><priority>0.6</priority></url>
+  <url><loc>https://kiran.thebeakers.com/areas/telugu.html</loc><priority>0.6</priority></url>
+  <url><loc>https://kiran.thebeakers.com/areas/ai-methods.html</loc><priority>0.6</priority></url>
+  <url><loc>https://kiran.thebeakers.com/areas/pedagogy.html</loc><priority>0.6</priority></url>
+</urlset>

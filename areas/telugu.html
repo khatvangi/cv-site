@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Telugu Literary Preservation — Kiran Boggavarapu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=IBM+Plex+Mono:wght@300;400;500&family=Noto+Sans+Devanagari:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-name">Kiran Boggavarapu</a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../about.html">About</a></li>
+    <li><a href="../publications.html">Publications</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+
+  <span class="label">Area 07</span>
+  <span class="status status-active">Active Project</span>
+  <h1>Telugu Literary Preservation</h1>
+
+  <p>
+    Knowledge disappears. Old Telugu texts sitting in Internet Archive scans, 
+    printed in letterpress typefaces that defeat modern OCR, containing Sanskrit 
+    ślokas in Telugu lipi with conjunct clusters that no training data covers. 
+    The people who can read these texts fluently are dying. The texts contain 
+    etymological, philosophical, and literary material that exists nowhere else. 
+    This is not an archival problem. It is an extinction event.
+  </p>
+
+  <h2>Bhāratī Nirukti</h2>
+
+  <p>
+    The primary project: an 800-page etymological and lexicographical work containing 
+    Sanskrit ślokas with Telugu prose commentary, citations from Vedamātṛ Sabhā, 
+    Vaiśeṣikī, and other sources. The original is a letterpress print scan on 
+    Internet Archive. OCR fails catastrophically on this material: visarga confused 
+    with vowel signs, anusvara placement errors, halant/virāma frequently missed, 
+    Sanskrit-specific conjuncts absent from Telugu OCR training data.
+  </p>
+
+  <h3>The Pipeline</h3>
+
+  <p>
+    Google Cloud Vision API for initial OCR (substantially better than Tesseract for 
+    Telugu). LLM correction pass: feed OCR output plus the original page image to 
+    Claude or GPT-4o with instructions to preserve exact orthography including 
+    anusvara/visarga placement. My verification against the source for every page 
+    (LLMs hallucinate plausible-looking Telugu conjuncts). Translation to Hindi and 
+    English with separate attention to Sanskrit ślokas, which must be translated from 
+    the Sanskrit meaning, not from the Telugu gloss.
+  </p>
+
+  <p>
+    Output: a trilingual critical edition typeset in XeLaTeX with Noto Serif Telugu, 
+    Noto Serif Devanagari, and proper OpenType shaping for the dense conjunct clusters 
+    that appear in Sanskrit-in-Telugu-lipi text.
+  </p>
+
+  <div class="figure-placeholder">
+    <span class="fig-label">Figure 1</span>
+    <span class="fig-desc">Sample page from Bhāratī Nirukti (Internet Archive scan) alongside corrected typeset output showing Telugu, Devanāgarī, and English in parallel.</span>
+  </div>
+
+  <h2>Why This Matters</h2>
+
+  <p>
+    Telugu has a literary tradition spanning over a thousand years. Much of its 
+    premodern scholarship exists only in deteriorating prints and manuscripts. 
+    The material is not duplicated in Sanskrit or Hindi sources. When these texts 
+    become unreadable, the knowledge they contain is gone. LLM-assisted workflows 
+    reduce the labor from impossible (one person, 800 pages, manual retype) to 
+    difficult but achievable (10-15 finished trilingual pages per day, 3-4 months 
+    for the full text).
+  </p>
+
+  <hr>
+
+  <p style="font-size:0.85rem; color:var(--ink-muted);">
+    Font stack: Noto Serif Telugu, Pothana2000, Noto Serif Devanagari. 
+    Typesetting: XeLaTeX with polyglossia. Version control: git-tracked source files.
+  </p>
+
+</div>
+
+<footer>
+  <div class="footer-left">एकं सत्</div>
+  <div class="footer-right"><a href="../index.html">Home</a> · <a href="mailto:kiran@mcneese.edu">kiran@mcneese.edu</a></div>
+</footer>
+
+</body>
+</html>

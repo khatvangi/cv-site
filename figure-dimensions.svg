@@ -1,0 +1,100 @@
+<svg viewBox="0 0 680 720" xmlns="http://www.w3.org/2000/svg">
+<style>
+  /* academia palette — parchment bg, brass/crimson accents */
+  .core-rect { fill: #8B2635; stroke: none; }
+  .core-title { fill: #E8DFD4; }
+  .core-sub { fill: #E8DFD4; opacity: 0.85; }
+  .band-label { fill: #C9A962; }
+  .node-rect { fill: #f5f0e8; stroke: #B8AA9A; }
+  .node-rect-est { fill: #f5f0e8; stroke: #C9A962; }
+  .node-title { fill: #1C1714; }
+  .node-desc { fill: #57534e; }
+  .connector { stroke: #B8AA9A; }
+  .connector-strong { stroke: #C9A962; opacity: 0.3; }
+  .band-line { stroke: #DDD4C7; }
+  .q-text { fill: #3d3835; }
+  .deva { fill: #C9A962; }
+</style>
+
+<!-- CENTER CORE -->
+<rect x="165" y="20" width="350" height="82" rx="6" class="core-rect"/>
+<text x="340" y="44" text-anchor="middle" dominant-baseline="central" font-family="'Noto Sans Devanagari', sans-serif" font-size="14" font-weight="500" class="core-title">एकं सत्</text>
+<text x="340" y="64" text-anchor="middle" dominant-baseline="central" font-family="'Cormorant Garamond', Georgia, serif" font-size="16" font-weight="500" class="core-title">Constraint, Code, and Complex Order</text>
+<text x="340" y="84" text-anchor="middle" dominant-baseline="central" font-family="'Crimson Pro', Georgia, serif" font-size="10" font-style="italic" class="core-sub">Hidden architectures across matter, life, knowledge, and computation</text>
+
+<!-- Connectors from core to bands -->
+<line x1="220" y1="102" x2="120" y2="155" class="connector-strong" stroke-width="0.7"/>
+<line x1="340" y1="102" x2="340" y2="155" class="connector-strong" stroke-width="0.7"/>
+<line x1="460" y1="102" x2="560" y2="155" class="connector-strong" stroke-width="0.7"/>
+<line x1="280" y1="102" x2="120" y2="325" class="connector" stroke-width="0.4" stroke-dasharray="3 4"/>
+<line x1="340" y1="102" x2="340" y2="325" class="connector" stroke-width="0.4" stroke-dasharray="3 4"/>
+<line x1="400" y1="102" x2="560" y2="325" class="connector" stroke-width="0.4" stroke-dasharray="3 4"/>
+<line x1="280" y1="102" x2="230" y2="500" class="connector" stroke-width="0.3" stroke-dasharray="3 4"/>
+<line x1="400" y1="102" x2="450" y2="500" class="connector" stroke-width="0.3" stroke-dasharray="3 4"/>
+
+<!-- BAND 1: NATURAL SYSTEMS -->
+<line x1="40" y1="150" x2="640" y2="150" class="band-line" stroke-width="0.5"/>
+<text x="40" y="172" font-family="'IBM Plex Mono', monospace" font-size="9" font-weight="500" letter-spacing="0.12em" class="band-label">NATURAL SYSTEMS</text>
+
+<!-- Node 1: Structural Chemistry (ESTABLISHED — heavier border) -->
+<rect x="40" y="188" width="193" height="92" rx="4" class="node-rect-est" stroke-width="1.2"/>
+<text x="52" y="210" font-family="'Cormorant Garamond', Georgia, serif" font-size="13.5" font-weight="600" class="node-title">Structural Chemistry,</text>
+<text x="52" y="226" font-family="'Cormorant Garamond', Georgia, serif" font-size="13.5" font-weight="600" class="node-title">Clusters, and Nanosystems</text>
+<text x="52" y="248" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">Electronic structure of atomic clusters.</text>
+<text x="52" y="262" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">Bonding, aromaticity, nanocatalysis.</text>
+
+<!-- Node 2: Origins + Genetic Code (merged) -->
+<rect x="243" y="188" width="194" height="92" rx="4" class="node-rect" stroke-width="0.5"/>
+<text x="255" y="210" font-family="'Cormorant Garamond', Georgia, serif" font-size="13.5" font-weight="600" class="node-title">Origins, Genetic Code,</text>
+<text x="255" y="226" font-family="'Cormorant Garamond', Georgia, serif" font-size="13.5" font-weight="600" class="node-title">and Biological Organization</text>
+<text x="255" y="248" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">Code as control architecture. Decoder</text>
+<text x="255" y="262" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">capacity, proteostasis, minimal viability.</text>
+
+<!-- Node 3: Protein Structure -->
+<rect x="447" y="188" width="193" height="92" rx="4" class="node-rect" stroke-width="0.5"/>
+<text x="459" y="210" font-family="'Cormorant Garamond', Georgia, serif" font-size="13.5" font-weight="600" class="node-title">Protein Structure</text>
+<text x="459" y="226" font-family="'Cormorant Garamond', Georgia, serif" font-size="13.5" font-weight="600" class="node-title">and Evolution</text>
+<text x="459" y="248" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">Fold robustness, reduced alphabets,</text>
+<text x="459" y="262" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">ancestral functions, metalloprotein design.</text>
+
+<!-- BAND 2: CONCEPTUAL AND SOCIAL SYSTEMS -->
+<line x1="40" y1="320" x2="640" y2="320" class="band-line" stroke-width="0.5"/>
+<text x="40" y="342" font-family="'IBM Plex Mono', monospace" font-size="9" font-weight="500" letter-spacing="0.12em" class="band-label">CONCEPTUAL AND SOCIAL SYSTEMS</text>
+
+<rect x="40" y="358" width="193" height="92" rx="4" class="node-rect" stroke-width="0.5"/>
+<text x="52" y="380" font-family="'Cormorant Garamond', Georgia, serif" font-size="13.5" font-weight="600" class="node-title">Epistemology</text>
+<text x="52" y="396" font-family="'Cormorant Garamond', Georgia, serif" font-size="13.5" font-weight="600" class="node-title">and Metaphysics</text>
+<text x="52" y="418" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">Formal models of knowledge, error,</text>
+<text x="52" y="432" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">selfhood, and reality. Vedānta. Buddha.</text>
+
+<rect x="243" y="358" width="194" height="92" rx="4" class="node-rect" stroke-width="0.5"/>
+<text x="255" y="380" font-family="'Cormorant Garamond', Georgia, serif" font-size="13.5" font-weight="600" class="node-title">Networks and Social</text>
+<text x="255" y="396" font-family="'Cormorant Garamond', Georgia, serif" font-size="13.5" font-weight="600" class="node-title">Code Geometry</text>
+<text x="255" y="418" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">How rules, enforcement, and interaction</text>
+<text x="255" y="432" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">produce large-scale order or collapse.</text>
+
+<rect x="447" y="358" width="193" height="92" rx="4" class="node-rect" stroke-width="0.5"/>
+<text x="459" y="380" font-family="'Cormorant Garamond', Georgia, serif" font-size="13.5" font-weight="600" class="node-title">Texts and Civilizational</text>
+<text x="459" y="396" font-family="'Cormorant Garamond', Georgia, serif" font-size="13.5" font-weight="600" class="node-title">Systems</text>
+<text x="459" y="418" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">Religious, philosophical, and historical</text>
+<text x="459" y="432" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">traditions as evolving knowledge structures.</text>
+
+<!-- BAND 3: METHODS AND TRANSMISSION -->
+<line x1="40" y1="490" x2="640" y2="490" class="band-line" stroke-width="0.5"/>
+<text x="40" y="512" font-family="'IBM Plex Mono', monospace" font-size="9" font-weight="500" letter-spacing="0.12em" class="band-label">METHODS AND TRANSMISSION</text>
+
+<rect x="40" y="528" width="290" height="92" rx="4" class="node-rect" stroke-width="0.5"/>
+<text x="52" y="550" font-family="'Cormorant Garamond', Georgia, serif" font-size="13.5" font-weight="600" class="node-title">Scientific AI and Discovery Infrastructure</text>
+<text x="52" y="578" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">Computational systems for reasoning, automation, and</text>
+<text x="52" y="592" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">scientific discovery. Machine-augmented inquiry.</text>
+
+<rect x="350" y="528" width="290" height="92" rx="4" class="node-rect" stroke-width="0.5"/>
+<text x="362" y="550" font-family="'Cormorant Garamond', Georgia, serif" font-size="13.5" font-weight="600" class="node-title">Chemical and Mathematical Pedagogy</text>
+<text x="362" y="578" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">Concept-driven teaching that preserves rigor</text>
+<text x="362" y="592" font-family="'Crimson Pro', Georgia, serif" font-size="9.5" class="node-desc">while improving clarity. Nine cognitive primitives.</text>
+
+<!-- Bottom -->
+<line x1="40" y1="656" x2="640" y2="656" class="band-line" stroke-width="0.5"/>
+<text x="340" y="680" text-anchor="middle" font-family="'Crimson Pro', Georgia, serif" font-size="12" font-style="italic" class="q-text">Across domains, the recurring question is the same: what hidden structures generate order?</text>
+<text x="340" y="706" text-anchor="middle" font-family="'Noto Sans Devanagari', sans-serif" font-size="11" class="deva">एकं सद् विप्रा बहुधा वदन्ति</text>
+</svg>

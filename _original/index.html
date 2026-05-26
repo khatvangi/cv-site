@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiran Boggavarapu</title>
+<meta name="description" content="Computational chemist and Vedāntic philosopher. Truth is one. The inquiry takes many forms.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=IBM+Plex+Mono:wght@300;400;500&family=Noto+Sans+Devanagari:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-top: 5rem;
+  }
+  .hero-deva {
+    font-family: var(--devanagari);
+    font-size: 1.3rem;
+    font-weight: 400;
+    color: var(--saffron);
+    letter-spacing: 0.12em;
+    margin-bottom: 0.8rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.2s forwards;
+  }
+  .hero h1 {
+    font-size: clamp(3rem, 7vw, 5rem);
+    margin-bottom: 1rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.35s forwards;
+  }
+  .hero-sub {
+    font-family: var(--display);
+    font-size: clamp(1.05rem, 2.2vw, 1.35rem);
+    font-weight: 400;
+    font-style: italic;
+    color: var(--ink-light);
+    line-height: 1.55;
+    max-width: 560px;
+    margin-bottom: 2rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.5s forwards;
+  }
+  .hero-line {
+    width: 50px; height: 1px;
+    background: var(--saffron);
+    margin-bottom: 1.8rem;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.65s forwards;
+  }
+  .hero-text {
+    max-width: 560px;
+    font-size: 1rem;
+    color: var(--ink-light);
+    line-height: 1.8;
+    opacity: 0;
+    animation: fadeUp 0.8s ease 0.8s forwards;
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-name">Kiran Boggavarapu</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="publications.html">Publications</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+
+  <header class="hero">
+    <div class="hero-deva">एकं सत् · Ekam Sat</div>
+    <h1>Kiran Boggavarapu</h1>
+    <p class="hero-sub">
+      <span class="devanagari" style="font-style:normal">एकं सद् विप्रा बहुधा वदन्ति</span><br>
+      Truth is one. The inquiry takes many forms.
+    </p>
+    <div class="hero-line"></div>
+    <p class="hero-text">
+      I am a computational chemist by training and a philosopher by commitment. 
+      My research began in the electronic structure of atomic clusters and has since 
+      expanded into protein evolution, Vedāntic epistemology, computational social science, 
+      pedagogy, and Telugu literary preservation. These are not separate interests. 
+      They ask the same question through different instruments: 
+      what is the structure of this thing, and how do I know?
+    </p>
+  </header>
+
+  <hr>
+
+  <span class="label">Areas of Inquiry</span>
+
+  <div class="area-grid">
+    <a href="areas/clusters.html" class="area-card">
+      <div class="area-num">01</div>
+      <div class="area-title">Structural Chemistry &amp; Cluster Science</div>
+      <div class="area-brief">Boron clusters, gold-hydrogen isolobality, triple aromaticity, aluminum hydrides. The electronic structure of matter at the nanoscale.</div>
+      <span class="status status-established">Established</span>
+    </a>
+
+    <a href="areas/proteins.html" class="area-card">
+      <div class="area-num">02</div>
+      <div class="area-title">Protein Design &amp; Molecular Evolution</div>
+      <div class="area-brief">Metalloprotein engineering via AlphaFold3, ancestral reconstruction of aminoacyl-tRNA synthetases, the molecular machinery of LUCA.</div>
+      <span class="status status-active">Active Research</span>
+    </a>
+
+    <a href="areas/vedanta.html" class="area-card">
+      <div class="area-num">03</div>
+      <div class="area-title">Vedānta &amp; Epistemology</div>
+      <div class="area-brief">Advaita Vedānta, Upaniṣadic source analysis, comparative Buddhist-Vedāntic philosophy. What the texts actually say versus what traditions claim.</div>
+      <span class="status status-active">Active Writing</span>
+    </a>
+
+    <a href="areas/cultural-criticism.html" class="area-card">
+      <div class="area-num">04</div>
+      <div class="area-title">Cultural Criticism &amp; Social Philosophy</div>
+      <div class="area-brief">The structural mechanics of everyday evil. How virtue-language gets weaponized. Why dharmic frameworks resist this and Abrahamic ones enable it.</div>
+      <span class="status status-active">Active Writing</span>
+    </a>
+
+    <a href="areas/epistemics.html" class="area-card">
+      <div class="area-num">05</div>
+      <div class="area-title">Computational Epistemology</div>
+      <div class="area-brief">Global epistemic mapping. What populations believe, what they cannot say, and the information structures that produce these silences.</div>
+      <span class="status status-development">In Development</span>
+    </a>
+
+    <a href="areas/pedagogy.html" class="area-card">
+      <div class="area-num">06</div>
+      <div class="area-title">Chemical Thinking &amp; Pedagogy</div>
+      <div class="area-brief">Nine cognitive primitives. Mathematics and chemistry as the same thought in different formalizations. Reality first, tools second.</div>
+      <span class="status status-active">Active Development</span>
+    </a>
+
+    <a href="areas/telugu.html" class="area-card">
+      <div class="area-num">07</div>
+      <div class="area-title">Telugu Literary Preservation</div>
+      <div class="area-brief">The Bhāratī Nirukti (800 pages). OCR + LLM-assisted trilingual recovery of endangered texts. Sanskrit in Telugu lipi.</div>
+      <span class="status status-active">Active Project</span>
+    </a>
+
+    <a href="areas/ai-methods.html" class="area-card">
+      <div class="area-num">08</div>
+      <div class="area-title">AI &amp; Scientific Method</div>
+      <div class="area-brief">LLM integration into research without compromising scientific epistemology. The Molecules special issue. AI for Chemistry curriculum.</div>
+      <span class="status status-active">Active</span>
+    </a>
+  </div>
+
+  <hr>
+
+  <div class="sidebar-info">
+    <div class="info-row">
+      <span class="info-label">Position</span>
+      <span class="info-value">Professor of Chemistry, McNeese State University</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Education</span>
+      <span class="info-value">Ph.D., Computational Chemistry, University of Hyderabad</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Contact</span>
+      <span class="info-value"><a href="mailto:kiran@mcneese.edu">kiran@mcneese.edu</a></span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Writing</span>
+      <span class="info-value"><a href="https://ayamatma.com" target="_blank">ayamatma.com</a></span>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footer-left">एकं सत्</div>
+  <div class="footer-right"><a href="mailto:kiran@mcneese.edu">kiran@mcneese.edu</a> · McNeese State University · 2026</div>
+</footer>
+
+</body>
+</html>

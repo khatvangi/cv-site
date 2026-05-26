@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Computational Epistemology — Kiran Boggavarapu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=IBM+Plex+Mono:wght@300;400;500&family=Noto+Sans+Devanagari:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-name">Kiran Boggavarapu</a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../about.html">About</a></li>
+    <li><a href="../publications.html">Publications</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+
+  <span class="label">Area 05</span>
+  <span class="status status-development">In Development</span>
+  <h1>Computational Epistemology</h1>
+
+  <p>
+    What does a population believe? What can it not say? What information structures 
+    produce these beliefs and silences? These are empirical questions. They can be 
+    measured, mapped, and tracked over time. The tools exist. The project is to build 
+    the infrastructure.
+  </p>
+
+  <h2>NewsKaleidoscope</h2>
+
+  <p>
+    A global epistemic mapping tool. The system ingests news and information sources 
+    across languages, identifies epistemic positions (what is asserted, what is assumed, 
+    what is absent), clusters them, and produces weekly reports showing how the same 
+    event looks through different epistemic frameworks.
+  </p>
+
+  <p>
+    Most media analysis tools stop at Tier 1 (major international outlets) and Tier 2 
+    (national media). The distinctive contribution of this project is Tier 3: sermons, 
+    YouTube channels, podcasts, local radio. These are the sources that shape what 
+    ordinary people actually believe, and they are systematically ignored by existing 
+    analysis tools. The gap between Tier 1 coverage and Tier 3 coverage of the same 
+    event is often the most informative signal in the data.
+  </p>
+
+  <p>
+    A second novel element: mapping <em>absence</em>. What a source does not say is 
+    often more revealing than what it does. Positions that cannot be articulated within 
+    a given epistemic framework, taboo subjects, structurally unspeakable propositions. 
+    These silences have structure, and that structure can be analyzed.
+  </p>
+
+  <h3>Technical Architecture</h3>
+
+  <p>
+    Curated RSS feeds (GDELT is insufficient). Helsinki-NLP for translation, Qwen for 
+    analysis. LLM council validation to reduce single-model risk. Weekly deep report 
+    output model. Open architectural decisions: database backend, output presentation 
+    format, speed optimization (current processing time of 2-3 hours per 76 articles 
+    is unacceptable for production use).
+  </p>
+
+  <h2>US Mirror Gap</h2>
+
+  <p>
+    A separate module focused specifically on the gap between how the United States 
+    understands itself and how it is understood elsewhere. The same event, the same 
+    policy, the same speech, seen through domestic and international epistemic 
+    frameworks. The discrepancies are the data.
+  </p>
+
+  <hr>
+
+  <p style="font-size:0.85rem; color:var(--ink-muted);">
+    This project is in active development. No public release yet. 
+    Infrastructure runs on a remote Linux server (codenamed nitrogen/boron).
+  </p>
+
+</div>
+
+<footer>
+  <div class="footer-left">एकं सत्</div>
+  <div class="footer-right"><a href="../index.html">Home</a> · <a href="mailto:kiran@mcneese.edu">kiran@mcneese.edu</a></div>
+</footer>
+
+</body>
+</html>

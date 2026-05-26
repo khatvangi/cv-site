@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Protein Design & Molecular Evolution — Kiran Boggavarapu</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=IBM+Plex+Mono:wght@300;400;500&family=Noto+Sans+Devanagari:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<nav>
+  <a href="../index.html" class="nav-name">Kiran Boggavarapu</a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="../about.html">About</a></li>
+    <li><a href="../publications.html">Publications</a></li>
+  </ul>
+</nav>
+
+<div class="page">
+
+  <span class="label">Area 02</span>
+  <span class="status status-active">Active Research — Early Stage</span>
+  <h1>Protein Design &amp; Molecular Evolution</h1>
+
+  <p>
+    This research direction applies the same question that drove the cluster work to a 
+    different substrate: what is the structural grammar of molecular recognition, and 
+    can we manipulate it? In clusters, the substrate was electron density. Here, it is 
+    amino acid sequence, three-dimensional fold, and the evolutionary record encoded 
+    in extant protein families.
+  </p>
+
+  <h2>Metalloprotein Design</h2>
+
+  <p>
+    Metal ions in proteins determine function. Carbonic anhydrase uses zinc. 
+    Replace it with magnesium and the enzyme dies. The question is: what sequence 
+    features enforce this specificity, and can they be rewritten?
+  </p>
+
+  <p>
+    The approach couples AlphaFold3 (structure prediction for protein-metal complexes) 
+    with Bayesian optimization (systematic search of sequence space). AF3 predicts the 
+    structure; the optimizer proposes mutations; the cycle repeats. The goal is not to 
+    design one protein but to evolve populations of variants and extract the rules 
+    governing metal selectivity. ESM-2 (protein language model) pre-screens candidates 
+    to expand the searchable space by roughly 100×.
+  </p>
+
+  <div class="figure-placeholder">
+    <span class="fig-label">Figure 1</span>
+    <span class="fig-desc">AF3 + Bayesian optimization workflow for metalloprotein design. Sequence → AF3 structure prediction → coordination geometry scoring → Bayesian proposal → iterate.</span>
+  </div>
+
+  <p>
+    The first target system is carbonic anhydrase Zn/Mg specificity: evolving the enzyme 
+    to switch metal preference while maintaining catalytic activity. If the rules are 
+    learnable, they constitute a "metal binding code" with applications in biosensor 
+    design, biocatalysis, and understanding how metalloprotein specificity evolved in 
+    the first place.
+  </p>
+
+  <h2>Ancestral Protein Reconstruction</h2>
+
+  <p>
+    Aminoacyl-tRNA synthetases (aaRS) are among the oldest protein families. They 
+    existed before the last universal common ancestor (LUCA) and carry information 
+    about the molecular machinery that preceded the split between bacteria and archaea. 
+    Ancestral sequence reconstruction (ASR) infers what these proteins looked like 
+    billions of years ago by working backward from extant sequences through phylogenetic 
+    trees.
+  </p>
+
+  <p>
+    The research questions are specific: What was the aaRS complement at LUCA? 
+    What do the reconstructed sequences tell us about the RNA world to protein world 
+    transition? Can we synthesize and test ancestral aaRS proteins for function?
+  </p>
+
+  <h2>Infrastructure</h2>
+
+  <p>
+    Computational work runs on an on-premise Linux server (dual NVIDIA TITAN RTX GPUs, 
+    24 GB VRAM each) with operational pipelines for AlphaFold3, ESMFold, GROMACS 
+    molecular dynamics, and automated pipeline orchestration via Docker.
+  </p>
+
+  <hr>
+
+  <p style="font-size:0.85rem; color:var(--ink-muted);">
+    This is an active research direction. No publications yet in this area. 
+    The cluster science <a href="clusters.html">publication record</a> establishes 
+    the computational methodology; this work extends it to biological macromolecules.
+  </p>
+
+</div>
+
+<footer>
+  <div class="footer-left">एकं सत्</div>
+  <div class="footer-right"><a href="../index.html">Home</a> · <a href="mailto:kiran@mcneese.edu">kiran@mcneese.edu</a></div>
+</footer>
+
+</body>
+</html>

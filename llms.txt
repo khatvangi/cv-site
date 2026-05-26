@@ -1,0 +1,47 @@
+# Kiran Boggavarapu
+
+> Professor of Chemistry at McNeese State University. Computational and structural chemistry of atomic clusters and nanosystems (B₂₀ planar-to-tubular transition, gold-hydrogen isolobality, triple aromaticity), protein structure and evolution via AlphaFold3 and evolutionary algorithms, philosophical inquiry in Advaita Vedānta and Upaniṣadic textual analysis, and chemical/mathematical pedagogy. Ph.D., University of Hyderabad. 82+ publications including Science (×2), Nature Materials, PNAS, Physical Review Letters (×2), JACS (×3), Angewandte Chemie (×3). ~6,200 citations, h-index 39, i10-index 54.
+
+The research is organized around a single recurring question: what hidden structures make complex systems possible, stable, and intelligible? Subjects span natural systems (chemistry, biology), conceptual and social systems (philosophy, networks, texts), and methods of transmission (AI for discovery, pedagogy) — unified by a first-principles search for codes, constraints, and architectures of order. The site motif एकं सत् (Ekam Sat, "the One Real") signals this unifying conviction.
+
+## Core pages
+- [Home](https://kiran.thebeakers.com/): research-dimensions overview, tagline "Constraint, Code, and Complex Order"
+- [About / Bio](https://kiran.thebeakers.com/about.html): full biography, positions, education, grants, editorial roles
+- [Publications](https://kiran.thebeakers.com/publications.html): publication list
+- [CV (PDF)](https://kiran.thebeakers.com/Kiran-Boggavarapu-CV.pdf): full curriculum vitae
+
+## Research dimensions — natural systems
+- [Structural Chemistry, Clusters, and Nanosystems](https://kiran.thebeakers.com/areas/structural-chemistry.html): electronic structure of atomic clusters; planar-to-tubular transition in boron (B₂₀ as embryo of single-walled boron nanotubes); aluminum hydride analogs of boranes; gold-hydrogen isolobality in silicon clusters; triple aromaticity; d-orbital aromaticity; spin conservation in cluster reactivity; nanocatalysis. Status: established (82+ publications, 6,000+ citations).
+- [Clusters](https://kiran.thebeakers.com/areas/clusters.html): atomic cluster chemistry detail
+- [Protein Structure and Evolution](https://kiran.thebeakers.com/areas/proteins.html): fold robustness; reduced amino acid alphabets; ancestral aminoacyl-tRNA synthetase reconstruction; metalloprotein design via AlphaFold3 + evolutionary algorithms; LUCA's molecular machinery. Status: active research.
+
+## Research dimensions — conceptual and social systems
+- [Epistemics](https://kiran.thebeakers.com/areas/epistemics.html): formal models of knowledge, error, selfhood, and reality; truth-centered dynamic epistemology; Advaita Vedānta; Upaniṣadic source analysis; the Buddha's silence as method (not metaphysical doctrine).
+- [Vedānta](https://kiran.thebeakers.com/areas/vedanta.html): Advaita Vedānta scholarship; dharmic analytical frameworks; Bhagavad Gītā poetry project translating Śaṅkarācārya's commentaries into English verse.
+- [Cultural Criticism](https://kiran.thebeakers.com/areas/cultural-criticism.html): essay series including "Banality of Evil 2.0" applying dharmic analysis to contemporary moral philosophy. Positions developed on hiṃsā/ahiṃsā (injury as descriptive category, not moral judgment) and satya (truth as ontological, not ethical).
+- [Telugu](https://kiran.thebeakers.com/areas/telugu.html): Telugu literary preservation; the Bhāratī Nirukti (800-page trilingual critical edition).
+
+## Research dimensions — methods and transmission
+- [AI Methods](https://kiran.thebeakers.com/areas/ai-methods.html): agentic and computational systems for scientific reasoning; workflow automation; cross-domain discovery; HPC pipelines; domain-specific copilots; LLM-integrated research methodology. Guest editor for a Molecules special issue on LLM-driven research methodology.
+- [Pedagogy](https://kiran.thebeakers.com/areas/pedagogy.html): "Chemical Thinking: The Grammar of Reality" — mathematics-for-chemistry course built on nine cognitive primitives; mathematics and chemistry as the same thought in different formalizations; reality first, tools second; conceptual compression without loss of rigor.
+
+## Profiles and external work
+- [Google Scholar](https://scholar.google.com/citations?user=YRfUC_MAAAAJ): h-index 39, i10-index 54, ~6,200 citations
+- [ORCID](https://orcid.org/0000-0003-0751-6459): 0000-0003-0751-6459
+- [GitHub](https://github.com/khatvangi): code projects, including spsdaily
+- [PhilPeople](https://philpeople.org/profiles/kiran-boggavarapu): philosophy profile
+- [ayamatma.com](https://ayamatma.com): long-form independent philosophical essays
+
+## Contact and affiliation
+- Email: kiran@mcneese.edu
+- Phone: 337-475-5768
+- Affiliation: Professor of Chemistry, McNeese State University, Lake Charles, Louisiana
+- Department Chair: 2015–2020
+- Office: Kirkman 221 E
+- Prior positions: Research Assistant Professor, Virginia Commonwealth University (2005–2007); Postdoctoral, Pacific Northwest National Laboratory / Washington State University (2002–2005)
+- Editorial: Associate Editor, Molecules; Guest Editor for Molecules special issues
+- Grants: TASC ($700K), Board of Regents RCS ($90K), Cottrell College ($44K), FWO Fellowship (Belgium), five endowed professorships
+
+## Optional
+- The eight research dimensions are organized in three bands: natural systems, conceptual and social systems, and methods of transmission. The site uses this band-and-card layout because the dimensions are distinct in subject matter but unified by a common concern — the deep architectures that make complex systems possible.
+- Additional in-development projects: NewsKaleidoscope (computational tool for global epistemic mapping), an "AI for Chemistry" course.

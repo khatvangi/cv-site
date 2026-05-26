@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kiran Boggavarapu</title>
+<meta name="description" content="Constraint, Code, and Complex Order. Research on the hidden architectures across matter, life, knowledge, and computation.">
+<meta name="author" content="Kiran Boggavarapu">
+<meta name="keywords" content="computational chemistry, structural chemistry, boron clusters, protein evolution, AlphaFold3, Advaita Vedanta, epistemology, pedagogy, McNeese State University">
+<link rel="canonical" href="https://kiran.thebeakers.com/">
+
+<!-- open graph -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Kiran Boggavarapu">
+<meta property="og:title" content="Kiran Boggavarapu — Constraint, Code, and Complex Order">
+<meta property="og:description" content="Professor of Chemistry, McNeese State University. Research across structural chemistry, protein evolution, Vedānta, and the architectures of complex order.">
+<meta property="og:url" content="https://kiran.thebeakers.com/">
+<meta property="og:image" content="https://kiran.thebeakers.com/assets/og-image.png">
+<meta property="profile:first_name" content="Kiran">
+<meta property="profile:last_name" content="Boggavarapu">
+
+<!-- twitter card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Kiran Boggavarapu — Constraint, Code, and Complex Order">
+<meta name="twitter:description" content="Research across structural chemistry, protein evolution, Vedānta, and the architectures of complex order.">
+<meta name="twitter:image" content="https://kiran.thebeakers.com/assets/og-image.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Crimson+Pro:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=IBM+Plex+Mono:wght@300;400;500&family=Noto+Sans+Devanagari:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  /* --- HERO (on dark bg) --- */
+  .hero {
+    min-height: 80vh;
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .hero-deva {
+    font-family: var(--devanagari); font-size: 1.3rem; font-weight: 400;
+    color: var(--saffron-glow); letter-spacing: 0.12em; margin-bottom: 0.6rem;
+    opacity: 0; animation: fadeUp 0.8s ease 0.2s forwards;
+  }
+  .hero h1 {
+    font-size: clamp(2.6rem, 6vw, 4.2rem); font-weight: 500;
+    color: var(--cream); margin-bottom: 0.4rem;
+    opacity: 0; animation: fadeUp 0.8s ease 0.35s forwards;
+  }
+  .hero-core {
+    font-family: var(--display); font-size: clamp(1.1rem, 2.4vw, 1.4rem);
+    font-weight: 400; font-style: italic; color: var(--saffron); margin-bottom: 1.8rem;
+    opacity: 0; animation: fadeUp 0.8s ease 0.45s forwards;
+  }
+  .hero-line {
+    width: 50px; height: 2px; margin-bottom: 1.8rem;
+    background: linear-gradient(90deg, var(--saffron), var(--saffron-glow));
+    opacity: 0; animation: fadeUp 0.8s ease 0.55s forwards;
+  }
+  .hero-text {
+    max-width: 580px; font-size: 1rem; color: var(--stone); line-height: 1.8;
+    opacity: 0; animation: fadeUp 0.8s ease 0.65s forwards;
+  }
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(16px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* --- BAND HEADERS (dark band) --- */
+  .band-header {
+    font-family: var(--label); font-size: 0.58rem; font-weight: 500;
+    letter-spacing: 0.16em; text-transform: uppercase; color: var(--brass);
+    padding: 1.2rem 0 0.4rem; border-top: 1px solid rgba(217, 119, 6, 0.2);
+  }
+  .band-header a { color: inherit; text-decoration: none; }
+  .band-header a:hover { color: var(--saffron-glow); text-decoration: none; }
+
+  /* --- DIMENSION GRIDS (dark band) --- */
+  .dim-grid {
+    display: grid; grid-template-columns: 1fr 1fr 1fr;
+    gap: 10px; margin-bottom: 0.5rem;
+  }
+  .dim-grid .area-card { padding: 1.5rem 1.6rem; border-radius: 4px; }
+  .dim-band3 {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .dim-band3 .area-card { padding: 1.5rem 1.6rem; border-radius: 4px; }
+
+  @media (max-width: 768px) {
+    .dim-grid { grid-template-columns: 1fr; }
+    .dim-band3 { grid-template-columns: 1fr; }
+  }
+</style>
+
+<!-- structured data for search engines and LLMs -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Kiran Boggavarapu",
+  "givenName": "Kiran",
+  "familyName": "Boggavarapu",
+  "url": "https://kiran.thebeakers.com/",
+  "image": "https://kiran.thebeakers.com/assets/og-image.png",
+  "email": "mailto:kiran@mcneese.edu",
+  "telephone": "+1-337-475-5768",
+  "jobTitle": "Professor of Chemistry",
+  "description": "Computational chemist working on structural chemistry of atomic clusters and nanosystems, protein evolution via AlphaFold3, philosophical inquiry in Advaita Vedanta, and pedagogy of mathematical chemistry.",
+  "worksFor": {
+    "@type": "CollegeOrUniversity",
+    "name": "McNeese State University",
+    "url": "https://www.mcneese.edu/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lake Charles",
+      "addressRegion": "LA",
+      "addressCountry": "US"
+    }
+  },
+  "alumniOf": [
+    {
+      "@type": "CollegeOrUniversity",
+      "name": "University of Hyderabad",
+      "address": { "@type": "PostalAddress", "addressCountry": "IN" }
+    },
+    {
+      "@type": "Organization",
+      "name": "Pacific Northwest National Laboratory / Washington State University"
+    }
+  ],
+  "knowsAbout": [
+    "Computational chemistry",
+    "Structural chemistry of atomic clusters",
+    "Boron clusters and boron nanotubes",
+    "Gold-hydrogen isolobality",
+    "Triple aromaticity",
+    "Protein structure prediction",
+    "AlphaFold3",
+    "Ancestral protein reconstruction",
+    "Advaita Vedanta",
+    "Upanishadic philosophy",
+    "Epistemology",
+    "Chemical and mathematical pedagogy",
+    "Telugu literary preservation",
+    "AI for scientific discovery"
+  ],
+  "sameAs": [
+    "https://orcid.org/0000-0003-0751-6459",
+    "https://scholar.google.com/citations?user=YRfUC_MAAAAJ",
+    "https://github.com/khatvangi",
+    "https://philpeople.org/profiles/kiran-boggavarapu",
+    "https://ayamatma.com"
+  ]
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-name">Kiran Boggavarapu</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="publications.html">Publications</a></li>
+  </ul>
+</nav>
+
+<!-- ========== DARK HERO ========== -->
+<div class="hero-dark">
+  <div class="hero-dark-inner">
+    <header class="hero">
+      <div class="hero-deva">एकं सत् · Ekam Sat</div>
+      <h1>Kiran Boggavarapu</h1>
+      <p class="hero-core">Constraint, Code, and Complex Order</p>
+      <div class="hero-line"></div>
+      <p class="hero-text">
+        I study the hidden architectures of complex order: the codes, constraints, and
+        generative structures that govern matter, biological systems, knowledge systems,
+        social formations, and scientific discovery. My research is unified by a
+        first-principles search for deep structure beneath surface diversity.
+      </p>
+    </header>
+  </div>
+</div>
+
+<!-- ========== DARK BAND: FIGURE + RESEARCH GRID ========== -->
+<div class="dark-band">
+  <div class="dark-band-inner">
+
+    <span class="label">Research Dimensions</span>
+
+    <!-- BAND 1: NATURAL SYSTEMS -->
+    <div class="band-header" style="border-top:none;"><a href="areas/natural-systems.html">Natural Systems</a></div>
+    <div class="dim-grid">
+      <a href="areas/structural-chemistry.html" class="area-card established">
+        <div class="area-title">Structural Chemistry, Clusters, and Nanosystems</div>
+        <div class="area-brief">Electronic structure of atomic clusters. Boron planarity and nanotubes (B₂₀). Gold-hydrogen isolobality. Triple aromaticity. Aluminum hydride analogs. Nanocatalysis. 82+ publications, 6,000+ citations.</div>
+        <span class="status status-established">Established</span>
+      </a>
+      <a href="areas/origins.html" class="area-card">
+        <div class="area-title">Origins, Genetic Code, and Biological Organization</div>
+        <div class="area-brief">The genetic code as control architecture, not naming table. Decoder capacity, synonymy necessity, context-conditional codon deployment. Minimal conditions for biological viability and evolvability.</div>
+        <span class="status status-active">Active Research</span>
+      </a>
+      <a href="areas/proteins.html" class="area-card">
+        <div class="area-title">Protein Structure and Evolution</div>
+        <div class="area-brief">Fold robustness, reduced amino acid alphabets, ancestral aaRS reconstruction, metalloprotein design via AlphaFold3 + evolutionary algorithms. LUCA's molecular machinery.</div>
+        <span class="status status-active">Active Research</span>
+      </a>
+    </div>
+
+    <!-- BAND 2: CONCEPTUAL AND SOCIAL SYSTEMS -->
+    <div class="band-header"><a href="areas/conceptual-social.html">Conceptual and Social Systems</a></div>
+    <div class="dim-grid">
+      <a href="areas/epistemology.html" class="area-card">
+        <div class="area-title">Epistemology and Metaphysics</div>
+        <div class="area-brief">Formal models of knowledge, error, selfhood, and reality. Advaita Vedānta, Upaniṣadic source analysis, the Buddha's silence as method. Truth-centered dynamic epistemology.</div>
+        <span class="status status-active">Active Writing</span>
+      </a>
+      <a href="areas/code-geometry.html" class="area-card">
+        <div class="area-title">Networks and Social Code Geometry</div>
+        <div class="area-brief">How local rules, enforcement structures, and network dynamics produce large-scale order, rigidity, adaptation, or collapse. Ideology and social structure as analyzable formal systems.</div>
+        <span class="status status-active">Active Research</span>
+      </a>
+      <a href="areas/texts.html" class="area-card">
+        <div class="area-title">Texts and Civilizational Systems</div>
+        <div class="area-brief">Structural and computational analysis of religious, philosophical, and historical traditions. Mahabharata manuscript work, Vedāntic textual analysis, Telugu literary preservation.</div>
+        <span class="status status-active">Active</span>
+      </a>
+    </div>
+
+    <!-- BAND 3: METHODS AND TRANSMISSION -->
+    <div class="band-header"><a href="areas/methods.html">Methods and Transmission</a></div>
+    <div class="dim-band3">
+      <a href="areas/ai-discovery.html" class="area-card">
+        <div class="area-title">Scientific AI and Discovery Infrastructure</div>
+        <div class="area-brief">Agentic and computational systems for scientific reasoning, workflow automation, and cross-domain discovery. HPC pipelines, domain-specific copilots, LLM-integrated research methodology.</div>
+        <span class="status status-active">Active</span>
+      </a>
+      <a href="areas/pedagogy.html" class="area-card">
+        <div class="area-title">Chemical and Mathematical Pedagogy</div>
+        <div class="area-brief">Nine cognitive primitives. Mathematics and chemistry as the same thought in different formalizations. Reality first, tools second. Conceptual compression without loss of rigor.</div>
+        <span class="status status-active">Active Development</span>
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<!-- ========== SAFFRON ACCENT STRIP ========== -->
+<div class="accent-strip">
+  <p>
+    These dimensions are distinct in subject matter but unified by a common concern:
+    the deep architectures that make complex systems possible.
+  </p>
+</div>
+
+<!-- ========== WARM CREAM: INFO + FOOTER ========== -->
+<div class="page page-wide" style="padding-top: 3rem;">
+
+  <div class="sidebar-info" style="border-top: none;">
+    <div class="info-row">
+      <span class="info-label">Position</span>
+      <span class="info-value">Professor of Chemistry, McNeese State University</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Education</span>
+      <span class="info-value">Ph.D., Computational Chemistry, University of Hyderabad</span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Contact</span>
+      <span class="info-value"><a href="mailto:kiran@mcneese.edu">kiran@mcneese.edu</a></span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Writing</span>
+      <span class="info-value"><a href="https://ayamatma.com" target="_blank">ayamatma.com</a></span>
+    </div>
+    <div class="info-row">
+      <span class="info-label">Citations</span>
+      <span class="info-value"><a href="https://scholar.google.com/citations?user=YRfUC_MAAAAJ" target="_blank">Google Scholar</a> · h-index 39 · ~6,200 citations</span>
+    </div>
+  </div>
+
+</div>
+
+<footer style="max-width:1000px;">
+  <div class="footer-left">एकं सत्</div>
+  <div class="footer-right"><a href="mailto:kiran@mcneese.edu">kiran@mcneese.edu</a> · McNeese State University · 2026</div>
+</footer>
+
+</body>
+</html>
